@@ -153,6 +153,10 @@ On the session branch `ccr-9874a94e-uedj88` (not merged into `mobile-ui` by this
 - Not seen: any sound heard (dummy audio driver; no error in the log); portrait (More as rows, "Back to" row); search; Gameplay, Interface, World and Advanced tabs; the links to Keyboard keys, Screen sizes, the rule screens and Edit HUD followed; dragging a slider with a finger; a segmented choice tapped; controller focus on the new rows; the other mobile screens at the new scale (lists, sheets, the controller pages, drawers); Android; the Deck.
 - Old notes in this file that say "All options", the "Inputs" page, or the title screen's Settings sheet describe what was there before.
 
+#### Android brought level with the Deck work (12 Dec 2026)
+
+The arm64 debug APK (Gradle, tilesets bundled, no sound pack) built from `8fc3e1c3` without a change to the code: the controller layout, the tabbed Settings screen, the sound options and Screen sizes are in it. The APK before it was from `b3d2295` (18 Nov). Nothing in it was run on a phone or an emulator; the session branch `claude/determined-pascal-52hde9` holds it and is not merged into `mobile-ui`. Upstream has not been merged since the 15 Nov baseline.
+
 #### Controller layout (19 Nov 2026): what was and was not seen
 
 Built and pushed to `mobile-ui`. Desktop build; the three unit-test tags pass (250 assertions; run before the last edits to `mobile_controls.cpp` and `mobile_hud.cpp`, which they do not cover). **Nothing was tried with a real controller or on a Steam Deck.** Everything below was seen at 1280x800 under Xvfb, the pages worked by scripted taps and the play screen by the virtual gamepad of `CATA_PAD_SCRIPT`.
